@@ -1,0 +1,304 @@
+<!-- ===== FILE: treatments.html ===== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treatments | Sakthi Dental Clinic</title>
+  <meta name="description" content="Explore our full range of dental treatments including teeth cleaning, implants, braces, root canal, veneers, and more at Sakthi Dental Clinic, Hosur.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="page-loader">
+    <img src="assets/images/SDC_Logo.png" alt="Sakthi Dental Clinic">
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-brand" aria-label="Sakthi Dental Clinic Home">
+        <img src="assets/images/SDC_Logo.png" alt="Sakthi Dental Clinic Logo">
+      </a>
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="treatments.html" class="active">Treatments</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+      <a href="#" class="nav-cta desktop-cta appointment-btn">Fix an Appointment</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <div class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="treatments.html" class="active">Treatments</a>
+    <a href="faqs.html">FAQs</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="#" class="nav-cta appointment-btn">Fix an Appointment</a>
+  </div>
+
+  <main>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our Treatments</h1>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <span>Treatments</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TREATMENTS SECTION ===== -->
+    <section class="section section-white treatments-page">
+      <div class="container">
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-category="all">All</button>
+          <button class="filter-tab" data-category="preventive">Preventive</button>
+          <button class="filter-tab" data-category="cosmetic">Cosmetic</button>
+          <button class="filter-tab" data-category="restorative">Restorative</button>
+          <button class="filter-tab" data-category="surgical">Surgical</button>
+          <button class="filter-tab" data-category="orthodontic">Orthodontic</button>
+        </div>
+
+        <div class="treatments-grid">
+
+          <!-- 1. Teeth Cleaning & Scaling — Preventive -->
+          <div class="treatment-card reveal" data-category="preventive">
+            <div class="card-img"><img src="assets/images/Teeth Cleaning.png" alt="Teeth Cleaning and Scaling"></div>
+            <div class="card-body">
+              <h3>Teeth Cleaning &amp; Scaling</h3>
+              <p class="card-description">At Sakthi Dental Clinic, we offer advanced, non-surgical gum care using modern LASER technology for precise and effective treatment. Whether you're dealing with early signs of gum disease or a more advanced condition, our skilled professionals ensure thorough cleaning to restore gum health. Scaling is advised for moderate cases to remove plaque and tartar buildup, while more severe periodontal issues may require deep cleaning procedures like root planing, supported by LASER treatment. This approach not only treats existing problems but also serves as a crucial preparatory step before any surgical intervention.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-preventive">Preventive</span>
+            </div>
+          </div>
+
+          <!-- 2. Tooth Filling — Restorative -->
+          <div class="treatment-card reveal" data-category="restorative">
+            <div class="card-img"><img src="assets/images/Tooth-Filling.jpg" alt="Tooth Filling"></div>
+            <div class="card-body">
+              <h3>Tooth Filling</h3>
+              <p class="card-description">At Sakthi Dental Clinic, we specialize in restoring smiles through expert tooth filling services. Whether tooth damage is caused by cavities, trauma, or wear from habits like teeth grinding or nail-biting, our team uses high-quality materials and the latest techniques to repair and protect your teeth. We focus on sealing gaps effectively to prevent future decay and ensure long-term oral health. Our goal is to preserve your natural tooth structure while enhancing both function and appearance, giving you a healthier, more confident smile.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-restorative">Restorative</span>
+            </div>
+          </div>
+
+          <!-- 3. Tooth Extraction — Surgical -->
+          <div class="treatment-card reveal" data-category="surgical">
+            <div class="card-img"><img src="assets/images/Teeth Extraction.png" alt="Tooth Extraction"></div>
+            <div class="card-body">
+              <h3>Tooth Extraction</h3>
+              <p class="card-description">When a tooth is beyond repair, Sakthi Dental Clinic ensures that the extraction process is handled with the utmost care and comfort. Our experienced dental team evaluates every option before recommending removal, but when necessary, we perform extractions using gentle techniques to minimize discomfort. We prioritize creating a stress-free environment, explaining each step to our patients. Your health and comfort are always our focus, and we aim to make tooth extraction as smooth and painless as possible, supporting you through every stage of recovery.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-surgical">Surgical</span>
+            </div>
+          </div>
+
+          <!-- 4. Artificial Complete Denture — Restorative -->
+          <div class="treatment-card reveal" data-category="restorative">
+            <div class="card-img"><img src="assets/images/Artificial Complete Denture.png" alt="Artificial Complete Denture"></div>
+            <div class="card-body">
+              <h3>Artificial Complete Denture</h3>
+              <p class="card-description">At Sakthi Dental Clinic, we craft high-quality complete dentures to restore both function and aesthetics for patients with missing teeth. Our dentures are designed with precision using durable materials, providing a natural look and a comfortable fit. Whether you're replacing several teeth or a full arch, our customized solutions help you regain confidence and improve daily functionality. We focus on delivering practical, long-lasting dentures that enhance your smile and overall oral health.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-restorative">Restorative</span>
+            </div>
+          </div>
+
+          <!-- 5. Dental Implants — Restorative -->
+          <div class="treatment-card reveal" data-category="restorative">
+            <div class="card-img"><img src="assets/images/Impants.png" alt="Dental Implants"></div>
+            <div class="card-body">
+              <h3>Dental Implants</h3>
+              <p class="card-description">Dental implants at Sakthi Dental Clinic offer a modern and reliable solution for replacing missing teeth. Using biocompatible materials like titanium, we securely place artificial roots into the jawbone, creating a stable foundation for prosthetic teeth. Our advanced implant procedures restore both the appearance and strength of your smile, ensuring a natural feel and long-lasting results. Trust our experienced team to help you regain optimal oral function and confidence with cutting-edge implant technology.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-restorative">Restorative</span>
+            </div>
+          </div>
+
+          <!-- 6. Laser Dentistry — Surgical -->
+          <div class="treatment-card reveal" data-category="surgical">
+            <div class="card-img"><img src="assets/images/Laser-Surgery.png" alt="Laser Dentistry"></div>
+            <div class="card-body">
+              <h3>Laser Dentistry</h3>
+              <p class="card-description">At Sakthi Dental Clinic, we utilize advanced laser technology to perform precise, minimally invasive dental treatments. From soft tissue surgeries to gum care, laser procedures offer faster healing, reduced discomfort, and enhanced accuracy. Whether you're undergoing gum reshaping or other corrective treatments, our state-of-the-art laser equipment ensures efficient, safe, and comfortable care tailored to your needs.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-surgical">Surgical</span>
+            </div>
+          </div>
+
+          <!-- 7. Root Canal Therapy — Orthodontic -->
+          <div class="treatment-card reveal" data-category="orthodontic">
+            <div class="card-img"><img src="assets/images/Root Canal Treatment.png" alt="Root Canal Therapy"></div>
+            <div class="card-body">
+              <h3>Root Canal Therapy</h3>
+              <p class="card-description">When tooth infections reach deep into the pulp, root canal treatment becomes essential. At Sakthi Dental Clinic, we carefully remove infected tissue, clean the area thoroughly, and seal the tooth to prevent future issues. Our focus is on relieving pain, eliminating infection, and preserving your natural tooth structure for long-term dental health.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-orthodontic">Orthodontic</span>
+            </div>
+          </div>
+
+          <!-- 8. Wisdom Tooth Extraction — Surgical -->
+          <div class="treatment-card reveal" data-category="surgical">
+            <div class="card-img"><img src="assets/images/Wisdom Teeth Removal.png" alt="Wisdom Tooth Extraction"></div>
+            <div class="card-body">
+              <h3>Wisdom Tooth Extraction</h3>
+              <p class="card-description">If impacted or problematic, wisdom teeth can cause discomfort and oral health risks. At Sakthi Dental Clinic, we specialize in gentle and effective wisdom tooth removal, using modern techniques and anesthesia options to ensure a smooth, pain-free experience. We also provide comprehensive post-operative care to support quick recovery and lasting comfort.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-surgical">Surgical</span>
+            </div>
+          </div>
+
+          <!-- 9. Fixed Partial Denture (Bridge) — Restorative -->
+          <div class="treatment-card reveal" data-category="restorative">
+            <div class="card-img"><img src="assets/images/Fixed Partial Denture.png" alt="Fixed Partial Denture Bridge"></div>
+            <div class="card-body">
+              <h3>Fixed Partial Denture (Bridge)</h3>
+              <p class="card-description">Our expertly crafted fixed partial dentures offer a secure solution for replacing missing teeth by anchoring prosthetic teeth to adjacent natural teeth or implants. At Sakthi Dental Clinic, we focus on custom-made dental bridges that restore your smile's appearance while improving chewing function and maintaining oral stability.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-restorative">Restorative</span>
+            </div>
+          </div>
+
+          <!-- 10. Teeth Whitening (Bleaching) — Cosmetic -->
+          <div class="treatment-card reveal" data-category="cosmetic">
+            <div class="card-img"><img src="assets/images/Bleaching.png" alt="Teeth Whitening Bleaching"></div>
+            <div class="card-body">
+              <h3>Teeth Whitening (Bleaching)</h3>
+              <p class="card-description">Brighten your smile with professional teeth whitening services at Sakthi Dental Clinic. We treat both external and internal stains, using safe bleaching agents to lighten your teeth by several shades. Whether addressing discoloration from food, beverages, or age, our whitening treatments restore your smile's natural radiance and boost your confidence.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-cosmetic">Cosmetic</span>
+            </div>
+          </div>
+
+          <!-- 11. Veneers — Cosmetic -->
+          <div class="treatment-card reveal" data-category="cosmetic">
+            <div class="card-img"><img src="assets/images/Veneer Treatment.jpg" alt="Dental Veneers"></div>
+            <div class="card-body">
+              <h3>Veneers</h3>
+              <p class="card-description">Transform your smile with dental veneers, thin, custom-made shells designed to cover imperfections such as chips, gaps, or discoloration. At Sakthi Dental Clinic, we offer high-quality veneers that enhance your teeth's appearance, giving you a flawless and natural-looking smile.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-cosmetic">Cosmetic</span>
+            </div>
+          </div>
+
+          <!-- 12. Pediatric Dentistry — Preventive -->
+          <div class="treatment-card reveal" data-category="preventive">
+            <div class="card-img"><img src="assets/images/Pediatric-dentistry.png" alt="Pediatric Dentistry"></div>
+            <div class="card-body">
+              <h3>Pediatric Dentistry</h3>
+              <p class="card-description">At Sakthi Dental Clinic, we provide gentle and comprehensive dental care for children. Our friendly team creates a welcoming environment, ensuring young patients feel safe and comfortable during their visits. From routine check-ups to preventive treatments, we focus on building healthy dental habits for a lifetime of bright smiles.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-preventive">Preventive</span>
+            </div>
+          </div>
+
+          <!-- 13. Flap Surgery — Surgical -->
+          <div class="treatment-card reveal" data-category="surgical">
+            <div class="card-img"><img src="assets/images/Flap-surgery.png" alt="Flap Surgery"></div>
+            <div class="card-body">
+              <h3>Flap Surgery</h3>
+              <p class="card-description">For advanced gum disease, flap surgery may be necessary. Our skilled team at Sakthi Dental Clinic performs this procedure by lifting the gum tissue to remove deep-seated plaque and bacteria, then repositioning it for optimal healing. This treatment helps prevent further periodontal issues and supports gum health.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-surgical">Surgical</span>
+            </div>
+          </div>
+
+          <!-- 14. Orthodontic Braces — Orthodontic -->
+          <div class="treatment-card reveal" data-category="orthodontic">
+            <div class="card-img"><img src="assets/images/Orthodonic-Treatment.png" alt="Orthodontic Braces"></div>
+            <div class="card-body">
+              <h3>Orthodontic Braces</h3>
+              <p class="card-description">Correct misaligned teeth with customized orthodontic treatments at Sakthi Dental Clinic. We offer a variety of braces, metal, ceramic, or lingual, to suit your preferences. Our goal is to achieve improved alignment, better bite function, and a confident, harmonious smile.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-orthodontic">Orthodontic</span>
+            </div>
+          </div>
+
+          <!-- 15. Clear Aligners — Cosmetic -->
+          <div class="treatment-card reveal" data-category="cosmetic">
+            <div class="card-img"><img src="assets/images/Aligner.png" alt="Clear Aligners"></div>
+            <div class="card-body">
+              <h3>Clear Aligners</h3>
+              <p class="card-description">For a discreet alternative to traditional braces, Sakthi Dental Clinic offers clear aligners. These transparent, removable trays gradually shift your teeth into perfect alignment, providing comfort and flexibility throughout your orthodontic journey.</p>
+              <button class="read-more-btn">Read more ↓</button>
+              <span class="category-badge badge-cosmetic">Cosmetic</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top-cta">
+      <h3>Ready to Transform Your Smile?</h3>
+      <p>Book your appointment today and experience world-class dental care.</p>
+      <a href="#" class="footer-cta-btn appointment-btn">Fix an Appointment <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/SDC_Logo.png" alt="Sakthi Dental Clinic" class="footer-brand-logo">
+          <p>Specialized dental care for women, children &amp; families. Trusted by Hosur since 2004 with 20+ years of clinical excellence.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a><a href="about.html">About Us</a><a href="treatments.html">Treatments</a><a href="faqs.html">FAQs</a><a href="contact.html">Contact Us</a><a href="privacy.html">Privacy Policy</a>
+          </div>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><p><a href="https://www.google.com/maps/dir//Shakthi+Dental+Clinic,+PRGF%2BPJ5,+Shanthi+Nagar+West,+Hosur,+Tamil+Nadu+635109/data=!4m8!4m7!1m0!1m5!1m1!1s0x3bae70b834cb9f4f:0x8559d8eabb73ecb3!2m2!1d77.82411!2d12.7267632" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline; text-underline-offset: 4px; transition: opacity 0.3s;" onmouseover="this.style.opacity=0.8" onmouseout="this.style.opacity=1">B2/8, SBM Layout, Anthivadi, Hosur, Tamil Nadu 635109, India</a></p></div>
+          <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><p>+91 9862890897</p><p>+91 9363298118</p></div></div>
+          <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:info@sakthidentalclinic.in">info@sakthidentalclinic.in</a></div>
+          <div class="footer-contact-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><p>Mon–Sun: 9 AM – 7 PM</p></div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 Sakthi Dental Clinic. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919862890897" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.570-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  <button id="back-to-top" aria-label="Back to top"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
+
+  <!-- Appointment Modal -->
+  <div class="modal-overlay" id="appointment-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header"><h2 id="modal-title">Book an Appointment</h2><button class="modal-close" aria-label="Close modal">✕</button></div>
+      <form id="modal-appointment-form" class="modal-form" novalidate>
+        <div class="form-group"><label for="m-name">Full Name <span class="required">*</span></label><input type="text" id="m-name" placeholder="Your full name" required><div class="form-error">This field is required</div></div>
+        <div class="form-group"><label for="m-phone">Phone Number <span class="required">*</span></label><input type="tel" id="m-phone" placeholder="+91 XXXXX XXXXX" required><div class="form-error">This field is required</div></div>
+        <div class="form-group"><label for="m-date">Preferred Date <span class="required">*</span></label><input type="date" id="m-date" required><div class="form-error">This field is required</div></div>
+        <div class="form-group"><label for="m-treatment">Select Treatment</label><select id="m-treatment"><option value="">-- Select a treatment --</option><option>Teeth Cleaning &amp; Scaling</option><option>Tooth Filling</option><option>Tooth Extraction</option><option>Artificial Complete Denture</option><option>Dental Implants</option><option>Laser Dentistry</option><option>Root Canal Therapy</option><option>Wisdom Tooth Extraction</option><option>Fixed Partial Denture (Bridge)</option><option>Teeth Whitening (Bleaching)</option><option>Veneers</option><option>Pediatric Dentistry</option><option>Flap Surgery</option><option>Orthodontic Braces</option><option>Clear Aligners</option><option>General Consultation</option></select></div>
+        <div class="form-group"><label for="m-message">Message (Optional)</label><textarea id="m-message" rows="3" placeholder="Any specific concerns?"></textarea></div>
+        <button type="submit" class="btn-submit">Confirm Appointment →</button>
+      </form>
+      <div class="modal-success"><div class="modal-checkmark"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><h3>Thank you!</h3><p>We'll confirm your appointment within 2 hours via phone.</p></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>const mdDate=document.getElementById('m-date');if(mdDate)mdDate.min=new Date().toISOString().split('T')[0];</script>
+</body>
+</html>
